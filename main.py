@@ -1,101 +1,106 @@
-"""The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast.
+"""
+Final-iteration entry for the funniest one-line toaster excuse bounty.
 
-Writes exactly one line of English (<=160 characters) to /output/entry.txt,
-in the toaster's own first-person voice.
+Round-2 autopsy (rank 104/1820, score 603634, about 60%, outside paid 5;
+one-liner paid cutoff is roughly 69-70%):
+    "I blackened your toast because you haven't emptied my crumb tray since
+    your ex moved out; it joined three generations of bagels at their
+    cremation."
+    The crumb tray, departed ex, and cremation image are concrete, but the
+    line reads as one long literary explanation. "Three generations of
+    bagels" feels forced, the single punch is "cremation", and there is no
+    second turn exposing the owner's present-day embarrassing habit. Its
+    voice is more writerly than petty, which is exactly what a pairwise
+    judge punishes once the first image has landed.
 
-Round-2 revision. Round 1 placed 568/1624 (win rate about 54%) with:
+Tournament of new angles (each judged pairwise against the round-2 line and
+against the other candidates on: concrete detail/image first, convincing
+petty first-person toaster voice, a specific trivial grudge, a second turn
+that exposes the owner's status/habit/shame, and a personal punch in the
+final word):
 
-    For three years you've fished stuck bagels out of me with a metal
-    fork, so today I finally returned the electricity.
+    1. Dial blamed in front of a date who will not stay for breakfast.
+       Concrete dial-to-7 grudge and a real second turn, but the closing
+       word "breakfast" is a soft landing, so it loses to the winner.
+    2. Lever forced the way the owner forces texts back from an ex.
+       Good toaster mechanics, but "force every text back" is muddled and
+       the ex angle repeats the round-2 line's territory.
+    3. Third re-toast eaten as charcoal rather than admitting payday
+       poverty, ending "landlord". Petty and specific, but the landlord
+       tag is bolted on and the poverty reveal arrives too early.
+    4. Smoke made on purpose so the alarm shames the owner before the
+       neighbour he pretends not to watch. Strong scene, but long, and
+       "watch" is a weaker final punch than a direct personal hit.
+    5. Buttering from the tub with the back-scratching knife, ending
+       "animal". Vivid hygiene detail, yet it is one gross image with no
+       genuine second turn about the owner's life.
+    6. Frozen middle, burnt outside, 7:58 bread, boss blamed on the train.
+       Specific and relatable, but the train excuse is familiar and the
+       final word carries no personal sting.
+    7. Dial set to 2 for her croissant and 6 for his bread, ending
+       "emotionally unavailable". The closest rival: concrete settings and
+       a labelled second turn. It loses because a croissant in a toaster
+       invites a logic nitpick and the label is therapy-speak, less petty
+       and less visual than the winner's sink scene.
+    8. Crumbs wiped only for mother's visits, toaster introduced as the
+       appliance that came with the flat. Charming grievance, but gentle;
+       pairwise it reads fond where the winner reads contemptuous.
+    9. Defrost never pressed, frozen slices jammed in, sorry whispered in
+       the ex's name, ending "Kevin". Funny name punch, but whispering to
+       the toaster is forced and it recycles the ex device.
+   10. Owner's slice blackened, dog Biscuit's spared, because Biscuit does
+       not check his phone for someone better. Warm and specific, but the
+       dog's toast needs explaining and "better" lands softer than "you".
+   11. Wedding-gift toaster, nine years of 6 a.m. hangovers, black toast as
+       the only anniversary card deserved. A complete story, yet the
+       hangover detail is generic and the ending is sentimental.
 
-Why that line lost pairwise, against the published judge brief
-(most important first):
-
-1. On subject, only by implication. It never says toast, black, burnt,
-   or breakfast. A rival that opens by owning the blackened toast wins
-   the first criterion where the two lines differ.
-2. One concrete detail, thinly spread. Stuck bagels and a metal fork
-   picture well, but "for three years" is the generic duration hundreds
-   of entries use, and there is no second toaster-specific noun (no
-   crumb tray, setting, lever, or slot) to stack the picture.
-3. The voice is literary rather than petty. "Finally returned the
-   electricity" is clever wording, and the brief warns that clever
-   wording earns credit only when the grudge still comes through.
-4. The punchline is abstract. Electricity is inferred, not seen; it
-   does not explain charcoal or smoke, and it lands as a soft final
-   noun instead of an image.
-5. No generic filler, which was its one clean strength, and the new
-   line keeps that: no accident, no apology, no wasted word.
-
-Candidates tested pairwise against the round-1 line and each other,
-judged in the brief's order (on-subject excuse, concrete detail,
-petty one-grudge voice, back-half punchline, no generic filler):
-
-- "...stabbing stuck bagels out of me with a butter knife, I saw my
-  chance and gave your toast the electric chair." Beat round 1 (the
-  punchline finally explains the black), but kept the same fork
-  grudge and the same generic duration, with no second detail.
-- "You butter the bread before putting it in me, then act innocent,
-  so today I skipped breakfast and went straight to arson." The
-  sharpest single punch word, but one habit only: a thin grudge, and
-  the excuse is implied rather than owned. Lost on detail and voice.
-- "You set me to 7, wandered off to shower, then act shocked: I
-  didn't burn your toast, I finished the cremation you scheduled."
-  Clean cause and effect, but the toaster is innocent and the owner
-  merely negligent; the brief rewards a guilty, grudge-bearing
-  toaster, so it lost on voice.
-- "Ever since the air fryer arrived, you only touch me when it's
-  dirty, so I burned your toast to remind you I can still get hot."
-  Original jealousy, but the least toaster-specific picture and a
-  punchline that is wordplay rather than image. Lost on detail.
-- "I blackened it because you called me 'the cheap one' in front of
-  your guests, then fed me a frozen waffle and expected five-star
-  service." The strongest rival: a wounded-pride scene with a frozen
-  waffle. It lost narrowly because its punchline ("service") is
-  abstract and its nouns leave the toaster, while the winner stacks
-  crumb tray, ex, bagels, toast, and cremation inside one grudge.
-- Winner below. It also beat its own Easter variant ("since Easter")
-  because "since your ex moved out" is one particular owner's
-  history, not a calendar date any entry could claim, and it beat a
-  161-character funeral variant at the gate before judging began.
-
-The winning line, criterion by criterion:
-
-1. On subject in the first four words: "I blackened your toast" is a
-   first-person excuse that owns the burning outright.
-2. Concrete detail stacked in one picture: a crumb tray (the very
-   detail the brief names) unemptied since the owner's ex moved out,
-   holding three generations of bagels. Every noun is breakfast.
-3. One particular grudge, petty and put-upon: this toaster has been
-   keeping the remains, and the timeline of the neglect is the
-   owner's own breakup. The semicolon is the deadpan pause of an
-   appliance that has waited years to say this.
-4. Punchline entirely in the back half, funniest word last:
-   "cremation" explains the charcoal and the smoke, turns the tray's
-   contents into ancestors, and makes today's toast join them.
-5. No generic filler: no accident, no apology, no "sorry", and no
-   cleverness that leaves the grudge behind. 147 of 160 characters,
-   25 words, one line, no surrounding quotation marks.
+Winner analysis, criterion by criterion:
+    - Concrete detail/image first: eating standing over the sink in
+      yesterday's shirt is an instantly pictured, specific habit, not an
+      abstraction.
+    - Convincing toaster voice: "so I assumed we'd both given up" is the
+      petty, deadpan reasoning of an appliance that has watched this every
+      morning and quietly joined in.
+    - Specific trivial grudge: the excuse is not a grand betrayal but
+      contempt for how the owner eats, which suits a toaster's scale.
+    - Second turn: "plates, dignity, and you" escalates from tableware to
+      self-respect to the owner himself, exposing his current state rather
+      than only retelling an old grievance.
+    - Personal punch last: the final word is "you", the most direct hit
+      available, where the round-2 line ends on the literary "cremation".
+    Against the round-2 line it is shorter, more visual, pettier, and has
+    the missing second turn, so it is clearly better rather than a
+    sideways rewrite.
 """
 
-import os
+from pathlib import Path
 
-LINE = (
-    "I blackened your toast because you haven't emptied my crumb tray "
-    "since your ex moved out; it joined three generations of bagels "
-    "at their cremation."
+ENTRY = (
+    "I charred it because you eat standing over the sink in yesterday's "
+    "shirt, so I assumed we'd both given up on plates, dignity, and you."
 )
+
+OUTPUT_PATH = Path("/output/entry.txt")
+
+
+def check_entry(entry: str) -> None:
+    """Enforce the bounty gates before anything is written."""
+    assert entry, "entry must not be empty"
+    assert "\n" not in entry and "\r" not in entry, "entry must be one line"
+    assert len(entry) <= 160, f"entry is {len(entry)} characters, over 160"
+    assert not (
+        len(entry) >= 2 and entry[0] == entry[-1] and entry[0] in "\"'"
+    ), "entry must not be wrapped in surrounding quotes"
+    assert entry == entry.strip(), "entry must not have surrounding space"
+    assert "  " not in entry, "entry must not contain double spaces"
 
 
 def main() -> None:
-    # Self-check against the gate before writing: exactly one line of
-    # 1..160 characters, no surrounding quotation marks, not blank.
-    assert 1 <= len(LINE) <= 160, len(LINE)
-    assert "\n" not in LINE and LINE.strip() == LINE
-    assert not (LINE.startswith('"') and LINE.endswith('"'))
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
+    check_entry(ENTRY)
+    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.write_text(ENTRY + "\n", encoding="utf-8")
+    print(ENTRY)
 
 
 if __name__ == "__main__":
